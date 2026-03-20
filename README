@@ -1,0 +1,94 @@
+# 📊 ELK Stack Setup using Docker (Elasticsearch + Kibana)
+
+This project demonstrates how to set up Elasticsearch and Kibana using Docker with a custom network.
+
+---
+
+## 🚀 Step 1: Pull Official Images
+
+docker pull elasticsearch:8.4.3
+docker pull kibana:8.4.3
+
+---
+
+## 🌐 Step 2: Create Docker Network
+
+docker network create mynetwork
+
+---
+
+## 🗄️ Step 3: Run Elasticsearch Container
+
+docker run -d --name elasticsearch --net mynetwork -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" elasticsearch:8.4.3
+
+---
+
+## 📈 Step 4: Run Kibana Container
+
+docker run -d --name kibana --net mynetwork -p 5601:5601 kibana:8.4.3
+
+---
+
+## 🌐 Access Kibana UI
+
+http://localhost:5601
+
+---
+
+## 📚 Reference
+
+https://github.com/gauravsoni1/kibana-udemy
+
+---
+
+# 🔍 Kibana Features
+
+## 📊 Analytics
+
+* Discover
+* Dashboard
+* Canvas
+* Graphs
+
+## 📡 Observability
+
+* Monitor data
+* Alerts
+* Cases
+* APM (Application Performance Monitoring)
+* User Experience Monitoring
+
+## 🔎 Enterprise Search
+
+* App Search
+* Workplace Search
+* Elasticsearch Integration
+
+## 🔐 Security
+
+* Infrastructure Security
+* Alerts
+* Cases
+
+## ⚙️ Management
+
+* Kibana Configuration
+* Query Elasticsearch
+* Integration Management
+
+---
+
+## 💡 Notes
+
+* 9200 → Elasticsearch API
+* 9300 → Internal communication
+* 5601 → Kibana UI
+
+---
+
+## ✅ Summary
+
+* Pulled Docker images
+* Created network
+* Deployed Elasticsearch & Kibana
+* Accessed Kibana dashboard

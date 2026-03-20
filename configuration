@@ -1,0 +1,57 @@
+pull the kibana official image in the docker hub.
+pull the elk from the docker hub
+
+create network for the both conatiners.
+
+docker create network
+ and run the container with the network and expose the container to port 9300
+
+ docker run command to elastic search
+
+ docker run -d -- name elasticsearch --net mynetwork -p 9200:9200 -p 9300:9300 -e "dicovery.type=single-node"elasticsearch:8.4.3
+
+
+ docker run command for the kibana.
+
+ docker run -d --name kibana --net mynetwork -p 5601:5601 kibana:8.4.3
+
+
+ localhost:5601
+
+ https://github.com/gauravsoni1/kibana-udemy
+
+
+
+ Kiban feautures                     
+
+ Analytics:
+ Discover
+ Dashboard:
+ Canavas and graphs
+
+ Observabality:
+ Monotor the data
+ alerts
+ cases
+ apm
+ user experience monitoring
+
+ Enterprise Search:
+ Easy easy Intergration:
+ app search
+ workplase search
+ elastic search
+
+ Security:
+ Infra Security:
+ Alerts
+ cases 
+
+ Management:
+ Kibana configuration
+ Query elastic search
+ Management and intergration
+
+
+ 
+ 
